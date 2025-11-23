@@ -1,0 +1,5 @@
+.streamlit/secrets.toml
+[200~.env
+*.pem
+*.key
+*.json

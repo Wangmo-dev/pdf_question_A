@@ -1,0 +1,15 @@
+credentials:
+  usernames:
+    sonam:
+      email: sonam@example.com
+      name: Sonam Yangzom
+      password: sonam123
+    tenzin:
+      email: tenzin@example.com
+      name: Tenzin Wangmo
+      password: tenzin123
+cookie:
+  expiry_days: 30
+  key: random_signature_key
+  name: pdf_qa_cookie
+preauthorized: null
